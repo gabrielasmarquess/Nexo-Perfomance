@@ -1,0 +1,6 @@
+{
+  "name": "NEXO Performance",
+  "description": "Premium SaaS-style landing page for NEXO Performance - Gestão de Tráfego Pago.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
