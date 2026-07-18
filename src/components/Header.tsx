@@ -56,14 +56,12 @@ export default function Header() {
 
         {/* Right Action Button */}
         <div className="hidden md:flex items-center">
-          <a
-            href={whatsappLink}
-            target="_blank"
-            referrerPolicy="no-referrer"
-            className="bg-[#0056D2] hover:bg-blue-700 text-white px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest transition-all rounded-sm border border-[#0056D2]"
+          <button
+            onClick={() => window.dispatchEvent(new CustomEvent('open-diagnostic'))}
+            className="bg-[#0056D2] hover:bg-blue-700 text-white px-5 py-2.5 text-[11px] font-bold uppercase tracking-widest transition-all rounded-sm border border-[#0056D2] cursor-pointer"
           >
             SOLICITAR DIAGNÓSTICO
-          </a>
+          </button>
         </div>
 
         {/* Mobile menu toggle */}
@@ -91,16 +89,16 @@ export default function Header() {
               </a>
             ))}
           </div>
-          <a
-            href={whatsappLink}
-            target="_blank"
-            referrerPolicy="no-referrer"
-            onClick={() => setIsMobileMenuOpen(false)}
-            className="flex items-center justify-center w-full bg-brand-blue text-white py-3 px-4 font-mono text-xs font-bold text-center border border-brand-blue transition-colors hover:bg-brand-blue/80"
+          <button
+            onClick={() => {
+              setIsMobileMenuOpen(false);
+              window.dispatchEvent(new CustomEvent('open-diagnostic'));
+            }}
+            className="flex items-center justify-center w-full bg-[#0056D2] text-white py-3 px-4 font-mono text-xs font-bold text-center border border-[#0056D2] transition-colors hover:bg-blue-700 rounded-sm"
           >
             SOLICITAR DIAGNÓSTICO
             <ArrowUpRight className="w-4 h-4 ml-1" />
-          </a>
+          </button>
         </div>
       )}
     </header>

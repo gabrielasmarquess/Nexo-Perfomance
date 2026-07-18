@@ -10,6 +10,7 @@ import FAQ from './components/FAQ';
 import WhyUs from './components/WhyUs';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
+import DiagnosticAssistant from './components/DiagnosticAssistant';
 
 export default function App() {
   return (
@@ -46,6 +47,9 @@ export default function App() {
 
       {/* Section 10: Rodapé */}
       <Footer />
+
+      {/* Interactive Diagnostic Chat Bot Assistant Modal & Floating CTA */}
+      <DiagnosticAssistant />
     </div>
   );
 }

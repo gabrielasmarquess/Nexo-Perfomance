@@ -81,15 +81,13 @@ export default function Hero() {
           className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto"
         >
           {/* Primary CTA - High Density style */}
-          <a
-            href={whatsappDiagnostico}
-            target="_blank"
-            referrerPolicy="no-referrer"
-            className="w-full sm:w-auto bg-[#FF5E00] text-black font-black px-8 py-4 text-xs font-mono uppercase tracking-widest hover:translate-x-1 transition-transform inline-flex items-center justify-center gap-2"
+          <button
+            onClick={() => window.dispatchEvent(new CustomEvent('open-diagnostic'))}
+            className="w-full sm:w-auto bg-[#FF5E00] text-black font-black px-8 py-4 text-xs font-mono uppercase tracking-widest hover:translate-x-1 transition-all inline-flex items-center justify-center gap-2 cursor-pointer border border-[#FF5E00]"
           >
             <span>SOLICITAR DIAGNÓSTICO</span>
             <ArrowUpRight className="w-4 h-4" />
-          </a>
+          </button>
 
           {/* Secondary CTA */}
           <a
